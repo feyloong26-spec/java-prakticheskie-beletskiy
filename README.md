@@ -2,7 +2,7 @@
 
 Белецкий А. Ю. · УИБО-03-24 · РТУ МИРЭА
 
-В Maven-проекте с целевой версией Java 17 у каждого задания своя точка входа и конфигурация IntelliJ IDEA. Ниже перечислены 28 заданий первого комплекта и 39 Java-запусков по ПР 3–6 Зориной.
+В Maven-проекте с целевой версией Java 17 у каждого задания своя точка входа и конфигурация IntelliJ IDEA. Ниже перечислены 28 заданий первого комплекта и 38 Java-запусков по ПР 3–6 Зориной.
 
 ## Выполненные задания
 
@@ -106,7 +106,6 @@
 | --- | --- |
 | [`З05.01`](src/main/java/ru/beletskiy/zorina/pr05/InsertionSortStudents.java) | Сортировка вставками по iDNumber |
 | [`З05.02`](src/main/java/ru/beletskiy/zorina/pr05/SortingStudentsByGPA.java) | Быстрая сортировка по убыванию GPA |
-| [`З05.03`](src/main/java/ru/beletskiy/zorina/pr05/MergeStudentLists.java) | Объединение двух списков сортировкой слиянием |
 | [`З05.04`](src/main/java/ru/beletskiy/zorina/pr05/ComparableDemo.java) | Реализация Comparable для Student |
 
 ### ПР 6, часть 1 · коллекции
