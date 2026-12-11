@@ -172,4 +172,3 @@
 | [`З06.2.03`](src/main/java/ru/beletskiy/zorina/pr06/ReplaceText.java) | Замена содержимого файла |
 | [`З06.2.04`](src/main/java/ru/beletskiy/zorina/pr06/AppendText.java) | Добавление текста в конец файла |
 
-Задания по файлам используют UTF-8. Все четыре конфигурации работают с `practice6.txt` в корне проекта или с путём, переданным первым аргументом.
