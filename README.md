@@ -2,9 +2,11 @@
 
 Белецкий А. Ю. · УИБО-03-24 · РТУ МИРЭА
 
-В Maven-проекте с целевой версией Java 17 у каждого задания своя точка входа и конфигурация IntelliJ IDEA. Ниже перечислены 28 заданий первого комплекта и 38 Java-запусков по ПР 3–6 Зориной.
+Проект Java 17 с отдельными конфигурациями запуска в IntelliJ IDEA.
 
-## Выполненные задания
+[ПР №1](#практическая-работа-1) · [ПР №2](#практическая-работа-2) · [ПР №3](#практическая-работа-3) · [ПР №4](#практическая-работа-4) · [ПР №5](#практическая-работа-5) · [ПР №6](#практическая-работа-6)
+
+## Практическая работа 1
 
 | Задание и исходный код | Что реализовано |
 | --- | --- |
@@ -43,11 +45,46 @@
 - [Конфигурации IntelliJ IDEA](.run/) для всех 28 заданий и общей проверки `99.00`.
 - UML-диаграммы [Author](docs/Author.svg), [Ball](docs/Ball.svg), [Shape](docs/Shape.svg), [Movable](docs/Movable.svg) и [дополнительных заданий](docs/Additional.svg).
 
-## Практики Зориной № 3–6
+## Практическая работа 2
 
-В IntelliJ IDEA конфигурации этих работ начинаются с `З03`, `З04`, `З05` или `З06`.
+Интерфейсы, строки, дата и время. Конфигурации IntelliJ IDEA начинаются с `З02`.
 
-### ПР 3, часть 1 · Swing
+### Часть 1. Интерфейсы
+
+| Задание и исходный код | Что реализовано |
+| --- | --- |
+| 1–2 | Готовые классы первого комплекта: [MovablePoint](src/main/java/ru/beletskiy/part3/movable/MovablePoint.java), [MovableCircle](src/main/java/ru/beletskiy/part3/movable/MovableCircle.java) и [MovableRectangle](src/main/java/ru/beletskiy/part3/movable/MovableRectangle.java). |
+| [`З02.1.03`](src/main/java/ru/beletskiy/zorina/pr02/interfaces/NameableDemo.java) | Имена объектов через Nameable. |
+| [`З02.1.04`](src/main/java/ru/beletskiy/zorina/pr02/interfaces/PriceableDemo.java) | Цены объектов через Priceable. |
+| 5 | [UML-диаграмма Movable в draw.io](docs/zorina/pr02/Movable_UML.drawio) и ранее разработанные классы точки и круга. |
+| [`З02.1.06–09`](src/main/java/ru/beletskiy/zorina/pr02/printing/PrintingDemo.java) | Printable, книга, журнал и магазин. |
+| [`З02.1.10`](src/main/java/ru/beletskiy/zorina/pr02/shop/ComputerStore.java) | Магазин компьютеров с вводом, поиском и удалением. |
+| [`З02.1.11`](src/main/java/ru/beletskiy/zorina/pr02/interfaces/TemperatureConverter.java) | Перевод температуры из градусов Цельсия. |
+| [`З02.1.12`](src/main/java/ru/beletskiy/zorina/pr02/text/UndoStringBuilder.java) | Текстовый буфер с отменой операций. |
+| [`З02.1.13`](src/main/java/ru/beletskiy/zorina/pr02/text/ObservableStringBuilder.java) | Оповещение наблюдателей при изменении текста. |
+
+### Часть 2. Реализация интерфейсов
+
+| Задание и исходный код | Что реализовано |
+| --- | --- |
+| [`З02.2.01–03`](src/main/java/ru/beletskiy/zorina/pr02/interfaces/MovementDemo.java) | Движение прямоугольника и SpeedTest. |
+| [`З02.2.04`](src/main/java/ru/beletskiy/zorina/pr02/interfaces/MathFunc.java) | Степень, модуль комплексного числа и длина окружности. |
+| [`З02.2.05–06`](src/main/java/ru/beletskiy/zorina/pr02/interfaces/ProcessStrings.java) | Подсчёт символов, нечётные позиции и инверсия. |
+| [`З02.2.07–08`](src/main/java/ru/beletskiy/zorina/pr02/printing/PublicationFilter.java) | Фильтрация книг и журналов. |
+
+### Часть 3. Дата и время
+
+| Задание и исходный код | Что реализовано |
+| --- | --- |
+| [`З02.3.01`](src/main/java/ru/beletskiy/zorina/pr02/dates/AssignmentDates.java) | Дата получения и системное время сдачи. |
+| [`З02.3.02`](src/main/java/ru/beletskiy/zorina/pr02/dates/DateComparison.java) | Сравнение введённой даты с системным временем. |
+| [`З02.3.03`](src/main/java/ru/beletskiy/zorina/pr02/dates/Student.java) | Форматирование даты рождения студента. |
+| [`З02.3.04`](src/main/java/ru/beletskiy/zorina/pr02/dates/CalendarObjects.java) | Создание объектов Date и Calendar. |
+| [`З02.3.05`](src/main/java/ru/beletskiy/zorina/pr02/dates/ListPerformance.java) | Сравнение операций ArrayList и LinkedList. |
+
+## Практическая работа 3
+
+### Часть 1. Swing
 
 | Задание | Что реализовано |
 | --- | --- |
@@ -56,7 +93,7 @@
 | [`З03.1.03`](src/main/java/ru/beletskiy/zorina/pr03/swing/ImageViewer.java) | Открытие изображения по пути из аргументов |
 | [`З03.1.04`](src/main/java/ru/beletskiy/zorina/pr03/swing/FrameAnimation.java) | Покадровая анимация |
 
-### ПР 3, часть 2 · static и массивы объектов
+### Часть 2. Static и массивы объектов
 
 | Задание | Что реализовано |
 | --- | --- |
@@ -68,7 +105,7 @@
 | [`З03.2.06`](src/main/java/ru/beletskiy/zorina/pr03/objects/StopWatch.java) | Класс секундомера |
 | [`З03.2.ДЗ`](src/main/java/ru/beletskiy/zorina/pr03/objects/SelectionSortTiming.java) | Домашнее задание · замер сортировки 100 000 чисел |
 
-### ПР 3, часть 3 · вложенные классы и события
+### Часть 3. Вложенные классы и события
 
 | Задание | Что реализовано |
 | --- | --- |
@@ -77,7 +114,11 @@
 | [`З03.3.03`](src/main/java/ru/beletskiy/zorina/pr03/swing/TextEditor.java) | Редактор с меню «Файл», «Правка» и «Справка» |
 | [`З03.3.04`](src/main/java/ru/beletskiy/zorina/pr03/swing/KeypadCalculator.java) | Калькулятор с сеткой кнопок |
 
-### ПР 4, часть 1 · рекурсия, вариант 3
+[UML класса StopWatch](docs/zorina/StopWatch.md) и [изображение для запуска З03.1.03](docs/zorina/example.png).
+
+## Практическая работа 4
+
+### Часть 1. Рекурсия, вариант 3
 
 | Задание | Что реализовано |
 | --- | --- |
@@ -87,7 +128,7 @@
 | [`З04.1.06`](src/main/java/ru/beletskiy/zorina/pr04/recursion/Primality.java) | Проверка числа на простоту |
 | [`З04.1.07`](src/main/java/ru/beletskiy/zorina/pr04/recursion/PrimeFactorization.java) | Разложение на простые множители |
 
-### ПР 4, часть 2 · исключения
+### Часть 2. Исключения
 
 | Задание | Что реализовано |
 | --- | --- |
@@ -100,7 +141,11 @@
 | [`З04.2.07`](src/main/java/ru/beletskiy/zorina/pr04/exceptions/CheckedKey.java) | Передача проверяемого исключения через throws |
 | [`З04.2.08`](src/main/java/ru/beletskiy/zorina/pr04/exceptions/RetryKey.java) | Повторный ввод после исключения |
 
-### ПР 5 · сортировка студентов
+[Мастерская по рекурсии на Python](src/main/python/zorina/pr04/recursion_workshop.py) содержит четыре решения. Команды `sum`, `power`, `reverse` и `fib` запускают их по отдельности.
+
+## Практическая работа 5
+
+Сортировка студентов.
 
 | Задание | Что реализовано |
 | --- | --- |
@@ -108,7 +153,9 @@
 | [`З05.02`](src/main/java/ru/beletskiy/zorina/pr05/SortingStudentsByGPA.java) | Быстрая сортировка по убыванию GPA |
 | [`З05.04`](src/main/java/ru/beletskiy/zorina/pr05/ComparableDemo.java) | Реализация Comparable для Student |
 
-### ПР 6, часть 1 · коллекции
+## Практическая работа 6
+
+### Часть 1. Коллекции
 
 | Задание | Что реализовано |
 | --- | --- |
@@ -116,7 +163,7 @@
 | [`З06.1.02`](src/main/java/ru/beletskiy/zorina/pr06/LinkedListDemo.java) | Операции LinkedList и очереди |
 | [`З06.1.03`](src/main/java/ru/beletskiy/zorina/pr06/DynamicArrayDemo.java) | Собственная коллекция на расширяемом массиве |
 
-### ПР 6, часть 2 · файлы
+### Часть 2. Файлы
 
 | Задание | Что реализовано |
 | --- | --- |
@@ -125,8 +172,4 @@
 | [`З06.2.03`](src/main/java/ru/beletskiy/zorina/pr06/ReplaceText.java) | Замена содержимого файла |
 | [`З06.2.04`](src/main/java/ru/beletskiy/zorina/pr06/AppendText.java) | Добавление текста в конец файла |
 
-### Материалы практик Зориной
-
-- [UML класса StopWatch](docs/zorina/StopWatch.md) и [изображение для запуска З03.1.03](docs/zorina/example.png).
-- [Мастерская по рекурсии на Python](src/main/python/zorina/pr04/recursion_workshop.py) содержит четыре решения из HTML-материала. Команды `sum`, `power`, `reverse` и `fib` запускают их по отдельности.
-- Задания по файлам используют текст UTF-8. Все четыре конфигурации работают с `practice6.txt` в корне проекта или с путём, переданным первым аргументом.
+Задания по файлам используют UTF-8. Все четыре конфигурации работают с `practice6.txt` в корне проекта или с путём, переданным первым аргументом.

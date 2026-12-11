@@ -11,6 +11,9 @@ public class MovableRectangle implements Movable {
         return topLeft.getXSpeed() == bottomRight.getXSpeed()
             && topLeft.getYSpeed() == bottomRight.getYSpeed();
     }
+    public boolean SpeedTest() {
+        return sameSpeed();
+    }
     private void checkSpeed() {
         if (!sameSpeed()) throw new IllegalStateException("У обеих точек скорость должна совпадать");
     }
