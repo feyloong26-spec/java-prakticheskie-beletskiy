@@ -20,7 +20,9 @@ public class Main {
             if (!sc.hasNextInt()) { System.out.println("Нужны только целые числа."); return; }
             values[i++] = sc.nextInt();
         } while (i < n);
-        int sum = 0, min = values[0], max = values[0];
+        // Сумма нескольких значений int может выйти за диапазон int.
+        long sum = 0;
+        int min = values[0], max = values[0];
         i = 0;
         while (i < values.length) {
             int value = values[i++];

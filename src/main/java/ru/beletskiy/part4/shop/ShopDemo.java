@@ -15,8 +15,13 @@ public class ShopDemo {
     public static void run(Scanner sc) {
         System.out.println("=== ПР4 Задание 3. Интернет-магазин ===");
         System.out.println("Демо-аккаунт: student / java123");
-        System.out.print("Логин: "); String login = sc.nextLine();
-        System.out.print("Пароль: "); String password = sc.nextLine();
+        System.out.print("Логин: ");
+        if (!sc.hasNextLine()) return;
+        String login = sc.nextLine();
+
+        System.out.print("Пароль: ");
+        if (!sc.hasNextLine()) return;
+        String password = sc.nextLine();
         if (!"student".equals(login) || !"java123".equals(password)) {
             System.out.println("Ошибка авторизации."); return;
         }
@@ -25,13 +30,20 @@ public class ShopDemo {
         while (true) {
             System.out.println("\n1 — Категории, 2 — Товары категории, 3 — Все товары, 4 — Добавить в корзину, 5 — Купить, 0 — Выход");
             System.out.print("Команда: ");
+            if (!sc.hasNext()) return;
             if (!sc.hasNextInt()) { System.out.println("Завершение (неверный ввод)."); return; }
             int command = sc.nextInt();
             switch (command) {
                 case 1 -> { for (Category c : Category.values()) System.out.println((c.ordinal() + 1) + ": " + c); }
                 case 2 -> {
                     System.out.print("Категория (1–3): ");
-                    if (!sc.hasNextInt()) { sc.nextLine(); System.out.println("Введите число."); break; }
+                    if (!sc.hasNext()) return;
+                    if (!sc.hasNextInt()) {
+                        // Пропускаем ошибочное значение, чтобы меню приняло следующую команду.
+                        sc.next();
+                        System.out.println("Введите число.");
+                        break;
+                    }
                     int categoryNumber = sc.nextInt();
                     if (categoryNumber < 1 || categoryNumber > Category.values().length) { System.out.println("Нет категории."); break; }
                     Category selected = Category.values()[categoryNumber - 1];
@@ -40,7 +52,12 @@ public class ShopDemo {
                 case 3 -> { for (Product p : CATALOG) System.out.println(p); }
                 case 4 -> {
                     System.out.print("ID товара: ");
-                    if (!sc.hasNextInt()) { sc.nextLine(); System.out.println("Введите число."); break; }
+                    if (!sc.hasNext()) return;
+                    if (!sc.hasNextInt()) {
+                        sc.next();
+                        System.out.println("Введите число.");
+                        break;
+                    }
                     int id = sc.nextInt(); Product found = null;
                     for (Product p : CATALOG) if (p.getId() == id) { found = p; break; }
                     if (found == null) System.out.println("Такого товара нет.");

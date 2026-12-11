@@ -1,7 +1,8 @@
 package ru.beletskiy.additional.rectangle;
 public class Rectangle {
-    private double width = -1, height = -1;
-    public Rectangle() { }
+    private final double width;
+    private final double height;
+    public Rectangle() { this(1, 1); }
     public Rectangle(double width, double height) { this.width = width; this.height = height; }
     public double getWidth() { return width; }
     public double getHeight() { return height; }

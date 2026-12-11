@@ -26,8 +26,14 @@ public class Matrix {
     public Matrix multiply(Matrix other) {
         if (columns != other.rows) throw new IllegalArgumentException("Столбцов слева должно быть столько же, сколько строк справа");
         double[][] result = new double[rows][other.columns];
-        for (int r = 0; r < rows; r++) for (int c = 0; c < other.columns; c++)
-            for (int k = 0; k < columns; k++) result[r][c] += data[r][k] * other.data[k][c];
+        // Элемент результата — скалярное произведение строки слева и столбца справа.
+        for (int row = 0; row < rows; row++) {
+            for (int column = 0; column < other.columns; column++) {
+                for (int k = 0; k < columns; k++) {
+                    result[row][column] += data[row][k] * other.data[k][column];
+                }
+            }
+        }
         return new Matrix(result);
     }
     public double get(int row, int column) { return data[row][column]; }

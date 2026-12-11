@@ -24,7 +24,8 @@ public class Part1Demo {
             if (!sc.hasNextInt()) { System.out.println("Неверный ввод."); return; }
             values[i++] = sc.nextInt();
         } while (i < n);
-        int total = 0, min = values[0], max = values[0];
+        long total = 0;
+        int min = values[0], max = values[0];
         i = 0;
         while (i < values.length) {
             total += values[i];

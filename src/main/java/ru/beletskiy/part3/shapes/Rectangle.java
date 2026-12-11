@@ -4,17 +4,21 @@ public class Rectangle extends Shape {
     public Rectangle() { this(1, 1); }
     public Rectangle(double width, double length) { this(width, length, "green", true); }
     public Rectangle(double width, double length, String color, boolean filled) {
-        super(color, filled); setWidth(width); setLength(length);
+        super(color, filled);
+        this.width = validateDimension(width, "Отрицательная ширина");
+        this.length = validateDimension(length, "Отрицательная длина");
     }
     public double getWidth() { return width; }
     public void setWidth(double width) {
-        if (width < 0) throw new IllegalArgumentException("Отрицательная ширина");
-        this.width = width;
+        this.width = validateDimension(width, "Отрицательная ширина");
     }
     public double getLength() { return length; }
     public void setLength(double length) {
-        if (length < 0) throw new IllegalArgumentException("Отрицательная длина");
-        this.length = length;
+        this.length = validateDimension(length, "Отрицательная длина");
+    }
+    private static double validateDimension(double dimension, String message) {
+        if (dimension < 0) throw new IllegalArgumentException(message);
+        return dimension;
     }
     @Override public double getArea() { return width * length; }
     @Override public double getPerimeter() { return 2 * (width + length); }
